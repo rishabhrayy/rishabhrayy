@@ -8,9 +8,9 @@
 
 ### Hi, I'm Rishabh
 
-AI Engineer in Melbourne with a Master of Artificial Intelligence from Monash University. I build AI features that keep working when the model doesn't: a deterministic core that always answers, a model on top that improves the answer, and fallbacks for every way it can fail.
+AI engineer and Data Analyst at Monash University in Melbourne, with a Master of Artificial Intelligence from Monash. I build AI features that keep working when the model doesn't: a deterministic core that always answers, a model on top that improves the answer, and fallbacks for every way it can fail.
 
-Right now I mentor student software teams at Monash and build RAY/OS, my own AI operating system.
+Right now I'm a Data Analyst on Monash's student system transformation, rebuilding business reports on Databricks. On the side I mentor student software teams at Monash and build RAY/OS, my own AI operating system.
 
 ## Featured work
 
@@ -64,6 +64,9 @@ Right now I mentor student software teams at Monash and build RAY/OS, my own AI 
   <img src="https://img.shields.io/badge/Vue_3-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" alt="Vue 3">
   <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
   <img src="https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white" alt="Astro">
+  <img src="https://img.shields.io/badge/SQL-336791?style=flat-square" alt="SQL">
+  <img src="https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white" alt="Databricks">
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logoColor=black" alt="Power BI">
 </p>
 
 ## Play in your browser
@@ -73,6 +76,6 @@ Right now I mentor student software teams at Monash and build RAY/OS, my own AI 
 | [Melbourne house prices](https://github.com/rishabhrayy/property-predictor) | XGBoost with an 80% price range, running entirely in the browser. 10.3% median error on sales it never saw. Shows what would move the price, and the same home in nearby suburbs. | [**Try it**](https://property.rishabhray.me) |
 | [Movie recommender](https://github.com/rishabhrayy/movie-recommender) | Pick a film, get five that share its cast, director, genre or plot, with the reason for each. The API also blends two films to find ones like both. | [**Try it**](https://movies.rishabhray.me) |
 | [Snake](https://github.com/rishabhrayy/snake-game) | Pygame compiled to WebAssembly, so the desktop game plays in the browser. Classic and Wrap modes, and a best score that sticks. | [**Play**](https://snake.rishabhray.me) |
-| [Ask about my work](https://github.com/rishabhrayy/ask-rishabh) | A RAG assistant over my site: hybrid search, cited answers, two model providers, and a no-model answer when both are down. Evaluated in CI. | [**Ask it**](https://rishabhray.me/#ask) |
+| [Ask about my work](https://github.com/rishabhrayy/ask-rishabh) | A RAG assistant over my site: hybrid search, cited answers, four models in a fallback chain, and a no-model answer when all are down. Evaluated and red-teamed in CI. The same engine runs [Workplace Q&A](https://github.com/rishabhrayy/au-workplace-qa) over the Fair Work Act. | [**Ask it**](https://rishabhray.me/#ask) |
 
 <sub>Full work rights in Australia to August 2029, no sponsorship required.</sub>
